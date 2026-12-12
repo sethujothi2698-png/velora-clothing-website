@@ -3,156 +3,277 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>VELORA | Fashion Store</title>
+
     <link rel="stylesheet" href="home.css">
 </head>
 
 <body>
 
-<header class="header">
-    <a href="home.html" class="logo">VELORA</a>
-
-    <nav>
-        <a href="#women">WOMEN</a>
-        <a href="#men">MEN</a>
-        <a href="#kids">KIDS</a>
-        <a href="#accessories">ACCESSORIES</a>
-    </nav>
-
-    <a href="cart.html" class="bag">
-        SHOPPING BAG (<span id="cartCount">0</span>)
-    </a>
-</header>
-
-<section class="hero">
-    <div class="hero-content">
-        <p>NEW COLLECTION 2026</p>
-        <h1>STYLE THAT<br>DEFINES YOU.</h1>
-        <p>Discover your style with VELORA.</p>
-        <a href="#collections" class="shop-btn">SHOP NOW</a>
+    <!-- TOP BANNER -->
+    <div class="top-banner">
+        FREE SHIPPING ON ORDERS ABOVE ₹1999
     </div>
-</section>
 
-<section id="collections" class="collections">
-    <h2>EXPLORE COLLECTIONS</h2>
-    <p class="subtitle">Find your perfect style</p>
+    <!-- HEADER -->
+    <header class="main-header">
 
-    <div class="category-grid">
+        <div class="header-content">
 
-        <a href="#women" class="category-card">
-            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=700" alt="Women's fashion">
-            <h3>WOMEN</h3>
-        </a>
+            <button class="menu-btn">☰</button>
 
-        <a href="#men" class="category-card">
-            <img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?w=700" alt="Men's fashion">
-            <h3>MEN</h3>
-        </a>
+            <a href="home.html" class="logo">VELORA</a>
 
-        <a href="#kids" class="category-card">
-            <img src="https://images.unsplash.com/photo-1503919005314-30d93d07d823?w=700" alt="Kids fashion">
-            <h3>KIDS</h3>
-        </a>
+            <nav class="nav-links">
+                <a href="#women">Women</a>
+                <a href="#men">Men</a>
+                <a href="#kids">Kids</a>
+                <a href="#new">New Arrivals</a>
+            </nav>
 
-        <a href="#accessories" class="category-card">
-            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=700" alt="Fashion accessories">
-            <h3>ACCESSORIES</h3>
-        </a>
+            <div class="header-icons">
 
-    </div>
-</section>
+                <span>⌕</span>
 
-<section id="women" class="products-section">
-    <h2>WOMEN'S COLLECTION</h2>
-    <div class="product-grid">
+                <span>♡</span>
 
-        <div class="product-card">
-            <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=600" alt="Women's dress">
-            <h3>Elegant Dress</h3>
-            <p>₹1,499</p>
-            <button onclick="addToCart(this)">ADD TO BAG</button>
+                <a href="cart.html" class="cart-icon">
+                    🛍
+                    <span id="cartCount">0</span>
+                </a>
+
+            </div>
+
         </div>
 
-        <div class="product-card">
-            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=600" alt="Women's outfit">
-            <h3>Casual Outfit</h3>
-            <p>₹1,199</p>
-            <button onclick="addToCart(this)">ADD TO BAG</button>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <p>NEW SEASON COLLECTION</p>
+
+            <h1>STYLE THAT<br>DEFINES YOU</h1>
+
+            <p>Discover your everyday fashion favourites.</p>
+
+            <a href="#new" class="shop-btn">SHOP NOW</a>
+
         </div>
 
-    </div>
-</section>
+    </section>
 
-<section id="men" class="products-section">
-    <h2>MEN'S COLLECTION</h2>
-    <div class="product-grid">
+    <!-- CATEGORIES -->
+    <section class="categories">
 
-        <div class="product-card">
-            <img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?w=600" alt="Men's outfit">
-            <h3>Classic Outfit</h3>
-            <p>₹1,299</p>
-            <button onclick="addToCart(this)">ADD TO BAG</button>
+        <h2>SHOP BY CATEGORY</h2>
+
+        <div class="category-container">
+
+            <div class="category-card">
+                <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=600"
+                     alt="Women's fashion">
+
+                <h3>WOMEN</h3>
+                <a href="#women">EXPLORE</a>
+            </div>
+
+            <div class="category-card">
+                <img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?w=600"
+     alt="Men's fashion">
+
+                <h3>MEN</h3>
+                <a href="#men">EXPLORE</a>
+            </div>
+
+            <div class="category-card">
+                <img src="https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?w=600"
+                     alt="Kids fashion">
+
+                <h3>KIDS</h3>
+                <a href="#kids">EXPLORE</a>
+            </div>
+
         </div>
 
-        <div class="product-card">
-            <img src="https://images.unsplash.com/photo-1516257984-b1b4d707412e?w=600" alt="Men's casual wear">
-            <h3>Casual Shirt</h3>
-            <p>₹999</p>
-            <button onclick="addToCart(this)">ADD TO BAG</button>
+    </section>
+
+    <!-- NEW ARRIVALS -->
+    <section class="products" id="new">
+
+        <h2>NEW ARRIVALS</h2>
+
+        <p>Discover the latest styles at VELORA.</p>
+
+        <div class="product-container">
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=500"
+                     alt="Women's outfit">
+                <h3>Elegant Outfit</h3>
+                <p>₹1499</p>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=500"
+                     alt="Fashion outfit">
+                <h3>Casual Collection</h3>
+                <p>₹999</p>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=500"
+                     alt="Stylish outfit">
+                <h3>Classic Style</h3>
+                <p>₹1299</p>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?w=500"
+                     alt="Fashion dress">
+                <h3>Premium Wear</h3>
+                <p>₹1799</p>
+            </div>
+
         </div>
 
-    </div>
-</section>
+    </section>
 
-<section id="kids" class="products-section">
-    <h2>KIDS COLLECTION</h2>
-    <div class="product-grid">
+    <!-- WOMEN COLLECTION -->
+    <section class="products" id="women">
 
-        <div class="product-card">
-            <img src="https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?w=600" alt="Kids clothing">
-            <h3>Kids Casual Wear</h3>
-            <p>₹799</p>
-            <button onclick="addToCart(this)">ADD TO BAG</button>
+        <h2>WOMEN'S COLLECTION</h2>
+
+        <div class="product-container">
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=500"
+                     alt="Women's dress">
+                <h3>Summer Dress</h3>
+                <p>₹1299</p>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1485230895905-ec40ba36b9bc?w=500"
+                     alt="Women's top">
+                <h3>Fashion Top</h3>
+                <p>₹899</p>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=500"
+                     alt="Women's jeans">
+                <h3>Denim Jeans</h3>
+                <p>₹1499</p>
+            </div>
+
         </div>
 
-        <div class="product-card">
-            <img src="https://images.unsplash.com/photo-1503919005314-30d93d07d823?w=600" alt="Kids fashion">
-            <h3>Kids Fashion Set</h3>
-            <p>₹899</p>
-            <button onclick="addToCart(this)">ADD TO BAG</button>
+    </section>
+
+    <!-- MEN COLLECTION -->
+    <section class="products" id="men">
+
+        <h2>MEN'S COLLECTION</h2>
+
+        <div class="product-container">
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=500"
+                     alt="Men's T-shirt">
+                <h3>Classic T-Shirt</h3>
+                <p>₹699</p>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?w=500"
+                     alt="Men's outfit">
+                <h3>Casual Wear</h3>
+                <p>₹1199</p>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1516257984-b1b4d707412e?w=500"
+                     alt="Men's shirt">
+                <h3>Formal Shirt</h3>
+                <p>₹999</p>
+            </div>
+
         </div>
 
-    </div>
-</section>
+    </section>
 
-<section id="accessories" class="products-section">
-    <h2>ACCESSORIES COLLECTION</h2>
-    <div class="product-grid">
+    <!-- KIDS COLLECTION -->
+    <section class="products" id="kids">
 
-        <div class="product-card">
-            <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600" alt="Fashion handbag">
-            <h3>Fashion Handbag</h3>
-            <p>₹1,099</p>
-            <button onclick="addToCart(this)">ADD TO BAG</button>
+        <h2>KIDS COLLECTION</h2>
+
+        <div class="product-container">
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?w=500"
+                     alt="Kids outfit">
+                <h3>Kids Casual Wear</h3>
+                <p>₹599</p>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1503919005314-30d93d07d823?w=500"
+                     alt="Kids clothing">
+                <h3>Kids Collection</h3>
+                <p>₹799</p>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1519457431-44ccd64a579b?w=500"
+                     alt="Children's fashion">
+                <h3>Party Wear</h3>
+                <p>₹999</p>
+            </div>
+
         </div>
 
-        <div class="product-card">
-            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600" alt="Fashion watch">
-            <h3>Classic Watch</h3>
-            <p>₹1,499</p>
-            <button onclick="addToCart(this)">ADD TO BAG</button>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter">
+
+        <h2>JOIN THE VELORA FAMILY</h2>
+
+        <p>Stay updated with our latest collections and offers.</p>
+
+        <div>
+            <input type="email" placeholder="Enter your email">
+            <button>SUBSCRIBE</button>
         </div>
 
-    </div>
-</section>
+    </section>
 
-<footer>
-    <h2>VELORA</h2>
-    <p>Fashion is an expression of who you are.</p>
-    <p>© 2026 VELORA. All Rights Reserved.</p>
-</footer>
+    <!-- FOOTER -->
+    <footer id="contact">
 
-<script type="module" src="home.js"></script>
+        <h2>VELORA</h2>
+
+        <p>Fashion is a way to express yourself.</p>
+
+        <div class="footer-links">
+            <a href="#women">Women</a>
+            <a href="#men">Men</a>
+            <a href="#kids">Kids</a>
+            <a href="#new">New Arrivals</a>
+        </div>
+
+        <p class="copyright">
+            © 2026 VELORA. All Rights Reserved.
+        </p>
+
+    </footer>
+
+    <!-- FIREBASE & SHOPPING SCRIPT -->
+    <script type="module" src="home.js"></script>
 
 </body>
 </html>
