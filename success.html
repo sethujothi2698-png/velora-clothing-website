@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Order Successful | VELORA</title>
+
+    <link rel="stylesheet" href="success.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="success-header">
+
+        <a href="home.html" class="logo">
+            VELORA
+        </a>
+
+        <span>ORDER CONFIRMATION</span>
+
+    </header>
+
+
+    <!-- SUCCESS CONTENT -->
+    <main class="success-container">
+
+        <div class="success-icon">
+            ✓
+        </div>
+
+        <h1>ORDER PLACED!</h1>
+
+        <p class="message">
+            Thank You For Shopping With VELORA.
+        </p>
+
+        <p class="description">
+            Your demo order has been successfully placed.
+            We hope you enjoy your shopping experience!
+        </p>
+
+
+        <!-- ORDER DETAILS -->
+        <div class="order-box">
+
+            <p class="order-label">
+                YOUR ORDER ID
+            </p>
+
+            <h3 id="orderId">
+                VELORA-DEMO
+            </h3>
+
+            <div class="order-divider"></div>
+
+            <p class="customer-label">
+                ORDER PLACED FOR
+            </p>
+
+            <h4 id="customerName">
+                Customer
+            </h4>
+
+        </div>
+
+
+        <!-- DEMO NOTICE -->
+        <p class="demo-note">
+            This is a demo order only. No real payment or purchase has been made.
+        </p>
+
+
+        <!-- BUTTONS -->
+        <div class="success-buttons">
+
+            <a href="home.html" class="shop-btn">
+                CONTINUE SHOPPING
+            </a>
+
+            <a href="cart.html" class="cart-btn">
+                VIEW SHOPPING BAG
+            </a>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>© 2026 VELORA. All Rights Reserved.</p>
+
+    </footer>
+
+
+    <!-- DISPLAY ORDER DETAILS -->
+    <script>
+
+        const savedOrderId =
+            localStorage.getItem("veloraOrderId");
+
+        const savedCustomerName =
+            localStorage.getItem("veloraCustomerName");
+
+        document.getElementById("orderId").textContent =
+            savedOrderId || "VELORA-DEMO";
+
+        document.getElementById("customerName").textContent =
+            savedCustomerName || "Customer";
+
+    </script>
+
+</body>
+</html>

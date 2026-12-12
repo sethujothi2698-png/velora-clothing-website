@@ -1,0 +1,171 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff;
+    color: #222;
+}
+
+header {
+    padding: 25px 7%;
+    border-bottom: 1px solid #ddd;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    color: #222;
+    text-decoration: none;
+}
+
+header span {
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.checkout-container {
+    width: 86%;
+    margin: 50px auto;
+}
+
+h1 {
+    font-size: 30px;
+    margin-bottom: 35px;
+    letter-spacing: 2px;
+}
+
+.checkout-layout {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 60px;
+}
+
+.customer-details,
+.order-summary {
+    padding: 25px;
+    border: 1px solid #ddd;
+}
+
+h2 {
+    font-size: 19px;
+    margin-bottom: 25px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-size: 13px;
+    margin-bottom: 8px;
+    margin-top: 15px;
+}
+
+input,
+textarea {
+    padding: 13px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    outline: none;
+    font-family: Arial, sans-serif;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #222;
+}
+
+textarea {
+    resize: vertical;
+}
+
+form button {
+    margin-top: 30px;
+    padding: 16px;
+    background: #222;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+form button:hover {
+    background: #555;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 0;
+    font-size: 14px;
+}
+
+.total {
+    font-weight: bold;
+    font-size: 18px;
+    border-top: 1px solid #ddd;
+    padding-top: 20px;
+}
+
+.checkout-product {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+    align-items: center;
+}
+
+.checkout-product img {
+    width: 75px;
+    height: 95px;
+    object-fit: cover;
+}
+
+.checkout-product p {
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+#confirmation {
+    margin-top: 30px;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #222;
+    color: white;
+    font-size: 12px;
+    margin-top: 50px;
+}
+
+@media (max-width: 768px) {
+    .checkout-layout {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .checkout-container {
+        width: 92%;
+        margin: 30px auto;
+    }
+
+    header {
+        padding: 20px 5%;
+    }
+
+    .logo {
+        font-size: 23px;
+    }
+}
